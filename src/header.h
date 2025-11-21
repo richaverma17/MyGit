@@ -1,9 +1,10 @@
-#ifndef HEADER.H
-#define HEADER.H
+#ifndef HEADER_H
+#define HEADER_H
 
 #include <string>
-#include <vector>
-#include <map>
+#include <bits/stdc++.h>
+#include <openssl/sha.h>
+#include <iomanip>
 
 using namespace std;
 
